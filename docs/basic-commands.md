@@ -101,3 +101,5 @@ Software security protects systems and users' personal information from unauthor
 ## 11. Conclusion
 
 Software engineering has positive and negative effects on the economy, society, and environment. It creates jobs, improves services, and supports innovation. However, challenges such as cybersecurity risks, electronic waste, and digital inequality must be addressed. Responsible software development can help maximize its benefits.
+
+Software engineering also supports sustainable development by encouraging the creation of secure, reliable, and energy-efficient software. Developers should consider the needs of users and the environment when designing software systems.
