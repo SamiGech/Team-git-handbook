@@ -2,13 +2,13 @@
 
 ## 1. Introduction
 
-Software certification and licensing are important parts of the software industry.
+Software certification and licensing are essential segments of the software industry.
 
 Certification demonstrates that a person has achieved a particular level of knowledge or skill. Licensing gives permission to use software under specific conditions.
 
 ## 2. Software Certification
 
-Software certification is a process of recognizing that an individual has demonstrated specific skills or knowledge.
+Software Certification: The process of verifying that software meets specific quality, security, safety, or technical standards.
 
 ### Importance of Software Certification
 
@@ -30,7 +30,7 @@ Examples of certification areas include:
 
 ## 4. Software Licensing
 
-A software license is a legal agreement that explains how users are allowed to use, copy, modify, or distribute software.
+Software Licensing: A legal agreement that explains how software can be used, copied, modified, and distributed.
 
 ### Common Types of Software Licenses
 
@@ -64,16 +64,6 @@ Software that users can use without paying, although it may still have restricti
 - Helps prevent unauthorized copying.
 - Supports legal software distribution.
 - Encourages responsible software use.
-
-## 7. Example Git Commands
-
-```bash
-git switch -c feature/remote-workflow
-git status
-git add docs/remote-workflow.md
-```
-
-These commands create a branch, check the working-tree status, and stage a file for a future commit.
 
 ## 8. Conclusion
 
