@@ -1,18 +1,3 @@
-1. `introduction.md` — Evolution of Software Engineering.
-2. `basic-commands.md` — Economic, Societal and Environmental Impact.
-
-Now let's prepare the third file: `branching.md`.
-
-According to the lab PDF, the third topic is **Software Professionalism and Accreditation**.&#x20;
-
-ISEC Lab 02 activity.pdf
-
-### **Step 3: Prepare&#x20;**`branching.md`
-
-1. Click `branching.md` in VS Code.
-2. Copy and paste the content below.
-3. Press **Ctrl + S**.
-
 # Software Professionalism and Accreditation
 
 ## 1. Introduction
@@ -36,6 +21,10 @@ A good software professional should demonstrate the following qualities:
 Accreditation is a process used to evaluate whether an educational program or institution meets established quality standards.
 
 In software engineering education, accreditation helps ensure that students receive appropriate knowledge and skills.
+
+### How Accreditation Bodies Evaluate Programs
+
+Accreditation bodies evaluate software engineering educational programs by reviewing their curriculum, teaching resources, laboratory facilities, and student learning outcomes. They check whether the program provides the knowledge and practical skills students need to become qualified software professionals.
 
 ### Importance of Accreditation
 
@@ -65,19 +54,32 @@ Software professionals should:
 
 The following commands demonstrate how a software team can organize its work:
 
-```
+```bash
 git switch -c feature/branching
 git status
 ```
 
 The first command creates and switches to a new branch. The second command checks the current Git working-tree status.
 
+## 6.1 Benefits and Challenges of Professional Accreditation
+
+### Benefits
+
+- Accreditation helps educational institutions maintain recognized quality standards.
+- It helps students gain knowledge and practical skills required by employers.
+- It encourages universities to improve their teaching methods and learning resources.
+- It increases confidence in the quality of software engineering education.
+
+### Challenges
+
+- Accreditation can require significant time and financial resources.
+- Institutions may need to update their courses regularly.
+- Maintaining quality standards requires continuous evaluation.
+
+### Example
+
+A university may review its software engineering courses, improve its programming laboratories, and introduce more practical projects to meet accreditation standards.
+
 ## 7. Conclusion
 
 Software professionalism and accreditation help improve the quality of software engineering work and education. Professional engineers should maintain technical skills, follow ethical standards, and take responsibility for the systems they develop.
-
-**Important:** Your lab PDF's scenario topic and its role-table filename are not perfectly matched. We are following the scenario topic while keeping the required filename.&#x20;
-
-ISEC Lab 02 activity.pdf
-
-Tell me when you have saved `branching.md`, and then we'll prepare the fourth file.
