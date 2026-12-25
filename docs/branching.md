@@ -22,6 +22,10 @@ Accreditation is a process used to evaluate whether an educational program or in
 
 In software engineering education, accreditation helps ensure that students receive appropriate knowledge and skills.
 
+### How Accreditation Bodies Evaluate Programs
+
+Accreditation bodies evaluate software engineering educational programs by reviewing their curriculum, teaching resources, laboratory facilities, and student learning outcomes. They check whether the program provides the knowledge and practical skills students need to become qualified software professionals.
+
 ### Importance of Accreditation
 
 - Improves the quality of education.
