@@ -1,18 +1,3 @@
-1. `introduction.md` — Evolution of Software Engineering.
-2. `basic-commands.md` — Economic, Societal and Environmental Impact.
-
-Now let's prepare the third file: `branching.md`.
-
-According to the lab PDF, the third topic is **Software Professionalism and Accreditation**.&#x20;
-
-ISEC Lab 02 activity.pdf
-
-### **Step 3: Prepare&#x20;**`branching.md`
-
-1. Click `branching.md` in VS Code.
-2. Copy and paste the content below.
-3. Press **Ctrl + S**.
-
 # Software Professionalism and Accreditation
 
 ## 1. Introduction
@@ -65,7 +50,7 @@ Software professionals should:
 
 The following commands demonstrate how a software team can organize its work:
 
-```
+```bash
 git switch -c feature/branching
 git status
 ```
@@ -75,9 +60,3 @@ The first command creates and switches to a new branch. The second command check
 ## 7. Conclusion
 
 Software professionalism and accreditation help improve the quality of software engineering work and education. Professional engineers should maintain technical skills, follow ethical standards, and take responsibility for the systems they develop.
-
-**Important:** Your lab PDF's scenario topic and its role-table filename are not perfectly matched. We are following the scenario topic while keeping the required filename.&#x20;
-
-ISEC Lab 02 activity.pdf
-
-Tell me when you have saved `branching.md`, and then we'll prepare the fourth file.
