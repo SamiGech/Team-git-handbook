@@ -86,3 +86,28 @@ Software certification helps demonstrate professional skills, while software lic
 ### Real-World Importance
 
 For example, a software developer with a cloud computing certification can demonstrate knowledge of cloud technologies to employers. Similarly, software licenses help organizations use applications legally and protect developers' rights.
+
+## 9. Practical Example of a Team Git Workflow
+
+Imagine five students working together on a software engineering handbook.
+
+1. Each student clones the shared GitHub repository to their computer.
+2. Each student creates a separate feature branch for their assigned task.
+3. Each student edits their assigned Markdown file.
+4. Each student commits their changes and pushes the feature branch to GitHub.
+5. Each student creates a Pull Request to request that their changes be added to the main branch.
+6. Another team member reviews the Pull Request and provides suggestions.
+7. The author makes any requested improvements.
+8. The Maintainer reviews and merges the Pull Request into the main branch.
+
+### Example Commands
+
+```bash
+git clone https://github.com/SamiGech/Team-git-handbook.git
+git switch -c feature/my-topic
+git add docs/my-file.md
+git commit -m "Add my documentation"
+git push -u origin feature/my-topic
+```
+
+This workflow helps team members work independently, review each other's contributions, and combine their work safely.
