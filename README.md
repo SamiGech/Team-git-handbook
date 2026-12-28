@@ -26,7 +26,7 @@ The purpose of this handbook is to explain important software engineering concep
 | remote-workflow.md | Software Certification and Licensing        |
 | pull-requests.md   | Code of Ethics and Professional Conduct     |
 
-## 4. Team Members
+## 4. Team Members - Updated by Nebiyu Elias
 
 1. Nibiyu Elias
 2. Nibonist Berhanu
@@ -45,3 +45,4 @@ The purpose of this handbook is to explain important software engineering concep
 ## 6. Conclusion
 
 This project demonstrates how software engineering knowledge can be documented and how a team can collaborate using Git and GitHub.
+
