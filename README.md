@@ -45,3 +45,9 @@ The purpose of this handbook is to explain important software engineering concep
 ## 6. Conclusion
 
 This project demonstrates how software engineering knowledge can be documented and how a team can collaborate using Git and GitHub.
+
+## Acknowledgment
+
+We would like to express our sincere gratitude to our instructors
+for their guidance, support, and valuable feedback throughout
+this project.
